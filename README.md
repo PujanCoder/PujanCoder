@@ -8,9 +8,11 @@
 
 <br />
 
+<p>
 <img src="https://img.shields.io/badge/Tilottama%2C%20Butwal%20%C2%B7%20Nepal-1A1B27?style=flat-square&logo=googlemaps&logoColor=70A5FD" alt="Location: Tilottama, Butwal, Nepal" />
 <img src="https://img.shields.io/badge/Computer%20Science%20Student-1A1B27?style=flat-square&logo=googlescholar&logoColor=70A5FD" alt="Computer Science Student" />
 <img src="https://komarev.com/ghpvc/?username=PujanCoder&label=Profile%20Views&color=1A1B27&style=flat-square" alt="Profile views" />
+</p>
 
 </div>
 
@@ -26,35 +28,45 @@ Computer Science student and aspiring AI/ML Engineer. I build machine learning s
 
 **Languages & Data**
 
+<p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+</p>
 
 **Machine Learning & Deep Learning**
 
+<p>
 <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
 <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+</p>
 
 **MLOps & Deployment**
 
+<p>
 <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLflow" />
 <img src="https://img.shields.io/badge/DVC-13ADC7?style=for-the-badge&logo=dvc&logoColor=white" alt="DVC" />
 <img src="https://img.shields.io/badge/Evidently%20AI-2F334D?style=for-the-badge&logoColor=70A5FD" alt="Evidently AI" />
 <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+</p>
 
 **Monitoring & Storage**
 
+<p>
 <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus" />
 <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana" />
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+</p>
 
 **Tooling**
 
+<p>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</p>
 
 <br />
 
@@ -62,8 +74,10 @@ Computer Science student and aspiring AI/ML Engineer. I build machine learning s
 
 <div align="center">
 
+<p>
 <img src="https://github-readme-stats.vercel.app/api?username=PujanCoder&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true&hide=contribs&card_width=490" alt="GitHub contribution statistics" />
 <img src="https://streak-stats.demolab.com?user=PujanCoder&theme=tokyonight&hide_border=true&card_width=490&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub streak statistics" />
+</p>
 
 <br />
 
@@ -87,6 +101,7 @@ A Zeek-driven network detection and response platform built on top of a CICIDS20
 - Model card that reports strong in-distribution scores alongside weak cross-dataset transfer instead of hiding it
 - Docker Compose deployment, Prometheus metrics, Evidently drift checks, MLflow/DVC pipeline and 85 automated tests
 
+<p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" height="22" />
 <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn" height="22" />
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" height="22" />
@@ -95,6 +110,7 @@ A Zeek-driven network detection and response platform built on top of a CICIDS20
 <img src="https://img.shields.io/badge/Evidently%20AI-2F334D?style=flat-square" alt="Evidently AI" height="22" />
 <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus" height="22" />
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" height="22" />
+</p>
 
 ### [Medical Imaging MLOps](https://github.com/PujanCoder/Medical-imaging-MLOps)
 
@@ -104,6 +120,7 @@ An end-to-end MLOps platform for medical image classification, demonstrated on t
 - Prometheus and Grafana monitoring, with data drift and performance monitoring built into the serving path
 - Model quality gate that registers or rejects a candidate model, backed by retraining and failure-recovery workflows
 
+<p>
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" height="22" />
 <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow" height="22" />
 <img src="https://img.shields.io/badge/DVC-13ADC7?style=flat-square&logo=dvc&logoColor=white" alt="DVC" height="22" />
@@ -111,6 +128,7 @@ An end-to-end MLOps platform for medical image classification, demonstrated on t
 <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus" height="22" />
 <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana" height="22" />
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" height="22" />
+</p>
 
 ### [GPT-2 Clone](https://github.com/PujanCoder/GPT-2-CLONE)
 
@@ -119,17 +137,21 @@ A GPT-2 implementation written from scratch in PyTorch: custom multi-head self-a
 - Configured to GPT-2 small dimensions: 12 layers, 768 embedding dimensions, 12 attention heads, 1024-token context, 50,257-token vocabulary
 - Modular architecture split across `attention.py`, `mlp.py`, `block.py`, `embeddings.py` and `gpt2.py`
 
+<p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" height="22" />
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" height="22" />
 <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" height="22" />
+</p>
 
 <br />
 
 ## Connect
 
+<p>
 <a href="https://github.com/PujanCoder"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://linkedin.com/in/pujan-pandey-0583b1321"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:pujanpandey012@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+</p>
 
 <br />
 
